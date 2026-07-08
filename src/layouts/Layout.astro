@@ -34,7 +34,7 @@ import '../styles/global.css';
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
       rel="stylesheet"
     />
   </head>
@@ -48,13 +48,82 @@ import '../styles/global.css';
       window.addEventListener('scroll', onScroll, { passive: true });
       onScroll();
 
-      // Menú móvil
+      // Menú móvil (pantalla completa)
       const toggle = document.querySelector('.menu-toggle');
       const links = document.querySelector('.nav-links');
-      toggle && toggle.addEventListener('click', () => links.classList.toggle('open'));
-      links && links.querySelectorAll('a').forEach((a) =>
-        a.addEventListener('click', () => links.classList.remove('open'))
-      );
+      const setMenu = (open) => {
+        if (!links) return;
+        links.classList.toggle('open', open);
+        toggle && toggle.classList.toggle('is-open', open);
+        document.documentElement.classList.toggle('nav-open', open);
+      };
+      toggle && toggle.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+
+      // Scroll suave a secciones SIN dejar el #hash en la URL
+      document.querySelectorAll('a[href^="#"]').forEach((a) => {
+        a.addEventListener('click', (e) => {
+          const id = a.getAttribute('href').slice(1);
+          const el = id && document.getElementById(id);
+          if (!el) return;
+          e.preventDefault();
+          setMenu(false);
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          history.replaceState(null, '', location.pathname);
+        });
+      });
+
+      // Formulario de contacto -> envío por correo vía FormSubmit (AJAX)
+      const contactForm = document.getElementById('contactForm');
+      const formNote = document.getElementById('formNote');
+      if (contactForm) {
+        contactForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const btn = contactForm.querySelector('button[type="submit"]');
+          const original = btn.innerHTML;
+          btn.disabled = true;
+          btn.textContent = 'Enviando…';
+          try {
+            const res = await fetch(contactForm.action, {
+              method: 'POST',
+              headers: { Accept: 'application/json' },
+              body: new FormData(contactForm),
+            });
+            if (res.ok) {
+              contactForm.reset();
+              if (formNote) { formNote.textContent = '¡Gracias! Su mensaje fue enviado. Le responderemos pronto.'; formNote.style.color = '#1fa855'; }
+            } else {
+              throw new Error('bad status');
+            }
+          } catch (err) {
+            if (formNote) { formNote.textContent = 'No se pudo enviar. Escríbanos por WhatsApp o inténtelo de nuevo.'; formNote.style.color = '#d33'; }
+          } finally {
+            btn.disabled = false;
+            btn.innerHTML = original;
+          }
+        });
+      }
+
+      // Contador animado 0 -> valor cuando el dato entra en pantalla
+      const animateCount = (el) => {
+        const to = parseFloat(el.dataset.to || '0');
+        const prefix = el.dataset.prefix || '';
+        const suffix = el.dataset.suffix || '';
+        const dur = 1400;
+        const start = performance.now();
+        const step = (now) => {
+          const p = Math.min((now - start) / dur, 1);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = prefix + Math.round(to * eased) + suffix;
+          if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      };
+      const countIO = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) { animateCount(e.target); countIO.unobserve(e.target); }
+        });
+      }, { threshold: 0.5 });
+      document.querySelectorAll('.count').forEach((el) => countIO.observe(el));
 
       // Reveal on scroll
       const io = new IntersectionObserver(

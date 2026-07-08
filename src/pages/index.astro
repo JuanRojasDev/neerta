@@ -10,7 +10,7 @@ const PHONE_DISPLAY = '+57 317 6477122';
   <header class="site-header">
     <div class="wrap nav">
       <a href="#inicio" class="logo" aria-label="Neerta — inicio">
-        <svg viewBox="0 0 44 34" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+        <svg viewBox="0 0 44 34" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <g fill="#1a97ef">
             <rect x="2" y="22" width="6.5" height="10" rx="2" />
             <rect x="12" y="16" width="6.5" height="16" rx="2" />
@@ -25,49 +25,69 @@ const PHONE_DISPLAY = '+57 317 6477122';
         <a href="#nosotros">Quiénes somos</a>
         <a href="#servicios">Servicios</a>
         <a href="#experiencia">Experiencia</a>
+        <a href="#sectores">Sectores</a>
         <a href="#contacto">Contacto</a>
       </nav>
 
       <div class="nav-cta">
-        <a href="#nosotros" class="btn btn-ghost">Conócenos</a>
-        <a href={WHATSAPP} class="btn btn-wa" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.6.1-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.5h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.3c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.4 15 4 13.5 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8.3-8 8.3z"/></svg>
-          WhatsApp
-        </a>
+        <a href="#contacto" class="btn btn-ghost">Contacto</a>
+        <a href={WHATSAPP} class="btn btn-primary" target="_blank" rel="noopener">Solicitar información</a>
       </div>
 
       <button class="menu-toggle" aria-label="Abrir menú"><span></span><span></span><span></span></button>
     </div>
   </header>
 
-  <!-- ============ HERO ============ -->
+  <!-- ============ HERO (full-bleed) ============ -->
   <section class="hero" id="inicio">
-    <div class="hero-bg"></div>
-    <div class="hero-grid"></div>
+    <div class="hero-media">
+      <img src="/img/hero.jpg" alt="Vista aérea de un intercambio vial con tráfico" fetchpriority="high" width="1600" height="1067" />
+    </div>
     <div class="wrap hero-inner">
-      <span class="eyebrow reveal">Compañía colombiana · Constituida en 2020</span>
+      <span class="eyebrow reveal">Compañía colombiana · Desde 2020</span>
       <h1 class="reveal">
-        Transporte, gestión comercial y administración ganadera con
-        <span class="accent">seriedad y trazabilidad</span>.
+        Gestión confiable para operaciones que <span class="u">producen valor</span>.
       </h1>
       <p class="lede reveal">
         Neerta acompaña a empresas, propietarios e inversionistas en la gestión de
-        operaciones logísticas, corporativas y productivas en Colombia. Confiabilidad,
-        cumplimiento y control operativo en cada proceso.
+        operaciones logísticas, corporativas y productivas en Colombia — con seriedad,
+        trazabilidad y cumplimiento.
       </p>
       <div class="hero-actions reveal">
         <a href={WHATSAPP} class="btn btn-wa" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.3c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.4 15 4 13.5 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8.3-8 8.3zm4.5-6c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.5-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.1-.6-1.5-.8-2-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.8.9-.8 2.1s.9 2.5 1 2.7c.1.2 1.9 2.9 4.6 4.1.6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.5-.3z"/></svg>
           Contactar por WhatsApp
         </a>
-        <a href="#servicios" class="btn btn-ghost">Ver servicios</a>
+        <a href="#servicios" class="btn btn-outline-light">Conocer servicios</a>
       </div>
+    </div>
+  </section>
 
-      <div class="hero-meta reveal">
-        <div><span class="n">2020</span><span class="l">Año de constitución</span></div>
-        <div><span class="n">+20</span><span class="l">Años de experiencia del equipo</span></div>
-        <div><span class="n">3</span><span class="l">Líneas de servicio integradas</span></div>
-        <div><span class="n">2</span><span class="l">Aeropuertos con operación</span></div>
+  <!-- ============ FRANJA CREDIBILIDAD ============ -->
+  <section class="trust">
+    <div class="wrap trust-inner">
+      <p class="trust-sub">Con operación en entornos de alta exigencia</p>
+      <div class="trust-items">
+        <div class="trust-item">
+          <span class="ti-ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18M8 2v4M16 2v4"/></svg></span>
+          <span class="n count" data-to="2020">2020</span>
+          <span class="l">Año de constitución</span>
+        </div>
+        <div class="trust-item">
+          <span class="ti-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.5L7 22l5-3 5 3-1.5-8.5"/></svg></span>
+          <span class="n count" data-to="20" data-prefix="+" data-suffix=" años">+20 años</span>
+          <span class="l">Experiencia del equipo</span>
+        </div>
+        <div class="trust-item">
+          <span class="ti-ico"><svg viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5c1.5-1.5 2-3.4 1.5-4-.6-.5-2.5 0-4 1.5L13.5 8.5 5.3 6.7c-.5-.1-.9.1-1.1.5l-.3.5c-.2.4-.1.9.3 1.2L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.3 4.8c.3.4.8.5 1.2.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></span>
+          <span class="n">El Dorado</span>
+          <span class="l">Aeropuerto de Bogotá</span>
+        </div>
+        <div class="trust-item">
+          <span class="ti-ico"><svg viewBox="0 0 24 24"><path d="M13 8c0-2.8-2.5-5-5.5-5S2 5.2 2 8"/><path d="M13 7.1A5.8 5.8 0 0 1 16.5 6c3 0 5.5 2.2 5.5 5"/><path d="M5.9 9.7c-2.2 2.2-2.3 5.5-.4 7.4l4.3-4.2 1.4-1.4 2.1-2.1c-1.9-2-5.2-1.8-7.4.3"/><path d="M11 15.5c.5 2.5-.2 4.5-1 6.5h4c2-5.5-.5-12-1-14"/></svg></span>
+          <span class="n">Cartagena</span>
+          <span class="l">Región Caribe</span>
+        </div>
       </div>
     </div>
   </section>
@@ -75,156 +95,154 @@ const PHONE_DISPLAY = '+57 317 6477122';
   <!-- ============ QUIÉNES SOMOS ============ -->
   <section class="about section-pad" id="nosotros">
     <div class="wrap about-grid">
+      <div class="photo about-photo reveal">
+        <img src="/img/about.jpg" alt="Edificio corporativo" width="1600" height="1067" loading="lazy" />
+      </div>
       <div class="reveal">
         <span class="eyebrow">Quiénes somos</span>
-        <h2>Un aliado confiable en la ejecución de operaciones.</h2>
-      </div>
-      <div class="about-body reveal">
-        <p>
-          Neerta nace como respuesta a necesidades reales de operación, logística y gestión
-          comercial de empresas que requieren apoyo especializado para ejecutar contratos,
-          estructurar ofertas, administrar activos productivos y fortalecer sus procesos.
-        </p>
-        <p>
-          Integramos tres líneas de servicio que normalmente se encuentran separadas
-          —transporte empresarial, asesoría corporativa comercial y gestión ganadera— para
-          ofrecer una visión integral de la operación bajo criterios de cumplimiento,
-          trazabilidad y eficiencia.
-        </p>
-
+        <h2>Un aliado confiable en la ejecución de sus operaciones.</h2>
+        <div class="about-body">
+          <p>
+            Neerta nace como respuesta a necesidades reales de operación, logística y gestión
+            comercial de empresas que requieren apoyo especializado para ejecutar contratos,
+            estructurar ofertas, administrar activos productivos y fortalecer sus procesos.
+          </p>
+          <p>
+            Integramos tres líneas que normalmente se encuentran separadas —transporte
+            empresarial, asesoría corporativa comercial y gestión ganadera— bajo criterios de
+            cumplimiento, trazabilidad y eficiencia.
+          </p>
+        </div>
         <div class="pillars">
-          <div class="pillar">
-            <h4><span class="dot"></span>Confianza</h4>
-            <p>Seriedad y orden en cada proceso que acompañamos.</p>
-          </div>
-          <div class="pillar">
-            <h4><span class="dot"></span>Trazabilidad</h4>
-            <p>Información y control operativo como base de la gestión.</p>
-          </div>
-          <div class="pillar">
-            <h4><span class="dot"></span>Experiencia</h4>
-            <p>Más de 20 años apoyando procesos empresariales.</p>
-          </div>
-          <div class="pillar">
-            <h4><span class="dot"></span>Visión integral</h4>
-            <p>Logística, estructuración empresarial y activos productivos.</p>
-          </div>
+          <div class="pillar"><h4><span class="dot"></span>Confianza</h4><p>Seriedad y orden en cada proceso.</p></div>
+          <div class="pillar"><h4><span class="dot"></span>Trazabilidad</h4><p>Información y control como base.</p></div>
+          <div class="pillar"><h4><span class="dot"></span>Experiencia</h4><p>+20 años en procesos empresariales.</p></div>
+          <div class="pillar"><h4><span class="dot"></span>Visión integral</h4><p>Logística, gestión y activos.</p></div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ============ SERVICIOS ============ -->
-  <section class="section-pad" id="servicios">
+  <section class="services section-pad" id="servicios">
     <div class="wrap">
       <div class="services-head reveal">
         <span class="eyebrow">Nuestros servicios</span>
         <h2>Tres líneas, una gestión integral.</h2>
         <p class="lede">
-          Conectamos la gestión logística, la estructuración empresarial y la administración
-          de activos productivos para generar confianza y valor.
+          Conectamos la gestión logística, la estructuración empresarial y la administración de
+          activos productivos para generar confianza y valor.
         </p>
       </div>
 
-      <!-- Servicio 1 -->
-      <article class="service reveal">
-        <div class="service-ico">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h11v5H3zM14 10h4l3 3v5h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></svg>
+      <!-- 01 Transporte -->
+      <article class="svc-row reveal">
+        <div class="photo svc-row-media">
+          <img src="/img/transporte.jpg" alt="Camioneta empresarial en carretera" width="1600" height="900" loading="lazy" />
         </div>
-        <div class="service-main">
-          <span class="service-num">01</span>
-          <h3>Transporte empresarial</h3>
-          <p>
-            Alquiler de vehículos —especialmente camionetas— para apoyar la ejecución de
-            contratos y operaciones empresariales, con experiencia en entornos de alta
-            exigencia como el Aeropuerto El Dorado (Bogotá) y el Aeropuerto de Cartagena.
-          </p>
-          <div class="service-tags">
-            <span>Alquiler de camionetas</span>
-            <span>Apoyo logístico a contratos</span>
-            <span>Coordinación operativa</span>
-            <span>Trazabilidad y seguimiento</span>
-            <span>Vehículos propios</span>
-          </div>
-        </div>
-        <div class="service-side">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <div class="svc-row-body">
+          <span class="svc-num">01 — TRANSPORTE EMPRESARIAL</span>
+          <h3>Vehículos disponibles para su operación.</h3>
+          <p>Alquiler de vehículos, especialmente camionetas, para apoyar la ejecución de contratos y operaciones empresariales, con experiencia probada en el Aeropuerto El Dorado (Bogotá) y el Aeropuerto de Cartagena.</p>
+          <ul class="svc-list">
+            <li>Alquiler de camionetas para empresas</li>
+            <li>Apoyo logístico a la ejecución de contratos</li>
+            <li>Coordinación operativa del servicio</li>
+            <li>Trazabilidad, seguimiento y vehículos propios</li>
+          </ul>
         </div>
       </article>
 
-      <!-- Servicio 2 -->
-      <article class="service reveal">
-        <div class="service-ico">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-5h6v5"/><path d="M9 11h.01M15 11h.01"/></svg>
+      <!-- 02 Corporativo -->
+      <article class="svc-row flip reveal">
+        <div class="photo svc-row-media">
+          <img src="/img/corporativo.jpg" alt="Reunión corporativa de trabajo" width="1600" height="1067" loading="lazy" />
         </div>
-        <div class="service-main">
-          <span class="service-num">02</span>
-          <h3>Gestión corporativa y comercial</h3>
-          <p>
-            Acompañamos a empresas que requieren fortalecer su capacidad comercial,
-            estructurar procesos y participar en oportunidades de contratación pública o
-            privada. Más de 20 años de experiencia en gestión empresarial, administrativa,
-            financiera, legal, operativa y estratégica.
-          </p>
-          <div class="service-tags">
-            <span>Constitución de empresas</span>
-            <span>Ofertas para contratos estatales</span>
-            <span>RUP ante cámaras de comercio</span>
-            <span>Acompañamiento comercial</span>
-            <span>Apoyo administrativo y legal</span>
-          </div>
-        </div>
-        <div class="service-side">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <div class="svc-row-body">
+          <span class="svc-num">02 — GESTIÓN CORPORATIVA Y COMERCIAL</span>
+          <h3>Estructura y experiencia para su empresa.</h3>
+          <p>Fortalecemos la capacidad comercial de empresas y las acompañamos en la participación de oportunidades de contratación pública o privada, con más de 20 años de experiencia en gestión empresarial, administrativa, financiera, legal y estratégica.</p>
+          <ul class="svc-list">
+            <li>Constitución de empresas</li>
+            <li>Presentación de ofertas para contratos estatales</li>
+            <li>Inscripción, renovación y actualización del RUP</li>
+            <li>Apoyo administrativo, financiero y legal</li>
+          </ul>
         </div>
       </article>
 
-      <!-- Servicio 3 -->
-      <article class="service reveal">
-        <div class="service-ico">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8c-1 0-2-1-2-2m18 2c1 0 2-1 2-2M5 8c0 4 3 9 7 9s7-5 7-9M5 8c0-2 1-3 2-3s2 1 2 3m10 0c0-2-1-3-2-3s-2 1-2 3M9 8h6M10 17l-1 4m6-4l1 4"/></svg>
+      <!-- 03 Ganadería -->
+      <article class="svc-row reveal">
+        <div class="photo svc-row-media">
+          <img src="/img/ganaderia.jpg" alt="Ganado en operación ganadera" width="1600" height="1067" loading="lazy" />
         </div>
-        <div class="service-main">
-          <span class="service-num">03</span>
-          <h3>Gestión ganadera y activos productivos</h3>
-          <p>
-            Administración de activos productivos y operaciones ganaderas enfocadas en levante
-            y ceba de terneros, compra y venta de ganado, y control operativo basado en
-            información, trazabilidad y resultados.
-          </p>
-          <div class="service-tags">
-            <span>Levante y ceba de terneros</span>
-            <span>Compra y venta de ganado</span>
-            <span>Administración de fincas</span>
-            <span>Control y trazabilidad</span>
-            <span>Reportes de gestión</span>
-          </div>
-        </div>
-        <div class="service-side">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <div class="svc-row-body">
+          <span class="svc-num">03 — GESTIÓN GANADERA Y ACTIVOS</span>
+          <h3>Administración con información y control.</h3>
+          <p>Administración de activos productivos y operaciones ganaderas enfocadas en levante y ceba de terneros, compra y venta de ganado, y control operativo basado en información, trazabilidad y resultados.</p>
+          <ul class="svc-list">
+            <li>Levante y ceba de terneros</li>
+            <li>Compra y venta de ganado</li>
+            <li>Administración de fincas</li>
+            <li>Control, trazabilidad y reportes de gestión</li>
+          </ul>
         </div>
       </article>
     </div>
   </section>
 
-  <!-- ============ EXPERIENCIA ============ -->
-  <section class="experience section-pad" id="experiencia">
-    <div class="hero-grid"></div>
-    <div class="wrap exp-grid">
-      <div class="reveal">
+  <!-- ============ EXPERIENCIA (imagen de fondo) ============ -->
+  <section class="exp section-pad on-dark" id="experiencia">
+    <div class="exp-bg">
+      <img src="/img/experiencia.jpg" alt="Acuerdo entre aliados de negocio" width="1600" height="1067" loading="lazy" />
+    </div>
+    <div class="wrap">
+      <div class="exp-head reveal">
         <span class="eyebrow">Experiencia</span>
-        <h2>Operación probada en entornos de <span class="accent">alta exigencia</span>.</h2>
+        <h2>Operación probada en entornos de <span class="u">alta exigencia</span>.</h2>
         <p class="lede">
           Desde 2020 hemos desarrollado experiencia en transporte empresarial y gestión
           operativa, con un equipo que suma más de dos décadas apoyando procesos comerciales,
           administrativos, financieros, legales y estratégicos.
         </p>
       </div>
-      <div class="stats reveal">
-        <div class="stat"><div class="n">2020</div><div class="l">Constituida en Colombia</div></div>
-        <div class="stat"><div class="n">+<em>20</em></div><div class="l">Años de experiencia del equipo</div></div>
-        <div class="stat"><div class="n"><em>El Dorado</em></div><div class="l">Operación en el aeropuerto de Bogotá</div></div>
-        <div class="stat"><div class="n"><em>Cartagena</em></div><div class="l">Operación en la región Caribe</div></div>
+
+      <div class="exp-stats stats reveal">
+        <div class="stat">
+          <div class="st-ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18M8 2v4M16 2v4"/></svg></div>
+          <div class="n count" data-to="2020">2020</div><div class="l">Constituida en Colombia</div>
+        </div>
+        <div class="stat">
+          <div class="st-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.5L7 22l5-3 5 3-1.5-8.5"/></svg></div>
+          <div class="n count" data-to="20" data-prefix="+">+20</div><div class="l">Años de experiencia del equipo</div>
+        </div>
+        <div class="stat">
+          <div class="st-ico"><svg viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5c1.5-1.5 2-3.4 1.5-4-.6-.5-2.5 0-4 1.5L13.5 8.5 5.3 6.7c-.5-.1-.9.1-1.1.5l-.3.5c-.2.4-.1.9.3 1.2L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.3 4.8c.3.4.8.5 1.2.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></div>
+          <div class="n"><em>El Dorado</em></div><div class="l">Aeropuerto de Bogotá</div>
+        </div>
+        <div class="stat">
+          <div class="st-ico"><svg viewBox="0 0 24 24"><path d="M13 8c0-2.8-2.5-5-5.5-5S2 5.2 2 8"/><path d="M13 7.1A5.8 5.8 0 0 1 16.5 6c3 0 5.5 2.2 5.5 5"/><path d="M5.9 9.7c-2.2 2.2-2.3 5.5-.4 7.4l4.3-4.2 1.4-1.4 2.1-2.1c-1.9-2-5.2-1.8-7.4.3"/><path d="M11 15.5c.5 2.5-.2 4.5-1 6.5h4c2-5.5-.5-12-1-14"/></svg></div>
+          <div class="n"><em>Cartagena</em></div><div class="l">Operación en la región Caribe</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTORES ============ -->
+  <section class="section-pad" id="sectores">
+    <div class="wrap">
+      <div class="sectors-head reveal">
+        <span class="eyebrow">A quién acompañamos</span>
+        <h2>Sectores y clientes que atendemos.</h2>
+        <p class="lede">Empresas que necesitan estructura, experiencia y capacidad de gestión externa.</p>
+      </div>
+      <div class="sector-grid reveal">
+        <div class="sector"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-4h6v4"/></svg><span>Consultoría e interventoría</span></div>
+        <div class="sector"><svg viewBox="0 0 24 24"><path d="M4 21V9l8-6 8 6v12M4 21h16M9 21v-6h6v6"/></svg><span>Construcción e ingeniería</span></div>
+        <div class="sector"><svg viewBox="0 0 24 24"><path d="M5 8c0 4 3 9 7 9s7-5 7-9M9 8h6M6 6l-1-2m14 2l1-2"/></svg><span>Empresas agropecuarias</span></div>
+        <div class="sector"><svg viewBox="0 0 24 24"><path d="M3 21h18M6 21v-8m4 8V9m4 12v-6m4 6V6"/></svg><span>Pymes y empresas familiares</span></div>
+        <div class="sector"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 21c0-4 3-6 7-6s7 2 7 6"/></svg><span>Inversionistas y propietarios de finca</span></div>
+        <div class="sector"><svg viewBox="0 0 24 24"><path d="M4 7h16v13H4zM4 7l4-4h8l4 4M9 12h6"/></svg><span>Sociedades y contratistas del Estado</span></div>
       </div>
     </div>
   </section>
@@ -233,43 +251,48 @@ const PHONE_DISPLAY = '+57 317 6477122';
   <section class="contact section-pad" id="contacto">
     <div class="wrap">
       <div class="contact-card reveal">
-        <div class="contact-left">
+        <div class="contact-aside">
+          <div class="cbg"><img src="/img/contacto.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
           <span class="eyebrow">Contacto</span>
           <h2>Hablemos de su operación.</h2>
-          <p>
-            Cuéntenos qué necesita gestionar. Le respondemos con una propuesta clara,
-            estructurada y orientada al cumplimiento.
-          </p>
-          <div class="contact-actions">
-            <div class="contact-line">
-              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-              {PHONE_DISPLAY}
-            </div>
-            <div class="contact-line">
-              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.7-7-11a7 7 0 0 1 14 0c0 5.3-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-              Bogotá y región Caribe · Colombia
-            </div>
+          <p>Cuéntenos qué necesita gestionar. Le respondemos con una propuesta clara, estructurada y orientada al cumplimiento.</p>
+          <div class="contact-lines">
+            <div class="contact-line"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>{PHONE_DISPLAY}</div>
+            <div class="contact-line"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.7-7-11a7 7 0 0 1 14 0c0 5.3-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Bogotá y región Caribe · Colombia</div>
           </div>
         </div>
-        <div class="contact-right">
-          <h3>Respuesta rápida por WhatsApp</h3>
-          <p>La vía más directa para resolver su solicitud y coordinar una operación.</p>
-          <a href={WHATSAPP} class="btn" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:18px;height:18px"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.3c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.4 15 4 13.5 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8.3-8 8.3zm4.5-6c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.5-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.1-.6-1.5-.8-2-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.8.9-.8 2.1s.9 2.5 1 2.7c.1.2 1.9 2.9 4.6 4.1.6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.5-.3z"/></svg>
-            Escribir por WhatsApp
-          </a>
+        <div class="contact-form-panel">
+          <h3>Escríbanos</h3>
+          <p>Complete el formulario y le contactamos por WhatsApp a la mayor brevedad.</p>
+          <form class="contact-form" id="contactForm" action="https://formsubmit.co/banquet@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Nuevo contacto desde neerta.com" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+            <div class="field row2">
+              <div class="field"><label for="f-nombre">Nombre</label><input id="f-nombre" name="Nombre" type="text" placeholder="Su nombre" required /></div>
+              <div class="field"><label for="f-empresa">Empresa</label><input id="f-empresa" name="Empresa" type="text" placeholder="Su empresa" /></div>
+            </div>
+            <div class="field"><label for="f-contacto">Teléfono o correo</label><input id="f-contacto" name="Contacto" type="text" placeholder="Cómo contactarle" required /></div>
+            <div class="field"><label for="f-mensaje">¿En qué podemos ayudarle?</label><textarea id="f-mensaje" name="Mensaje" rows="4" placeholder="Cuéntenos sobre su operación o servicio de interés"></textarea></div>
+            <button type="submit" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:18px;height:18px"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              Enviar mensaje
+            </button>
+            <p class="form-note" id="formNote">Le responderemos a la mayor brevedad.</p>
+          </form>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ============ FOOTER ============ -->
-  <footer class="site-footer">
+  <footer class="site-footer on-dark">
     <div class="wrap">
       <div class="footer-top">
-        <div>
+        <div class="footer-brand">
           <a href="#inicio" class="logo" aria-label="Neerta">
-            <svg viewBox="0 0 44 34" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+            <svg viewBox="0 0 44 34" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <g fill="#1a97ef">
                 <rect x="2" y="22" width="6.5" height="10" rx="2" />
                 <rect x="12" y="16" width="6.5" height="16" rx="2" />
@@ -281,25 +304,24 @@ const PHONE_DISPLAY = '+57 317 6477122';
           </a>
           <p>Gestión confiable para operaciones que producen valor. Transporte, gestión comercial y administración ganadera en Colombia.</p>
         </div>
-        <nav class="footer-nav">
-          <div class="footer-col">
-            <h5>Servicios</h5>
-            <a href="#servicios">Transporte empresarial</a>
-            <a href="#servicios">Gestión corporativa</a>
-            <a href="#servicios">Gestión ganadera</a>
-          </div>
-          <div class="footer-col">
-            <h5>Compañía</h5>
-            <a href="#nosotros">Quiénes somos</a>
-            <a href="#experiencia">Experiencia</a>
-            <a href="#contacto">Contacto</a>
-          </div>
-          <div class="footer-col">
-            <h5>Contacto</h5>
-            <a href={WHATSAPP} target="_blank" rel="noopener">WhatsApp</a>
-            <a href="#contacto">Bogotá · Caribe</a>
-          </div>
-        </nav>
+        <div class="footer-col">
+          <h5>Servicios</h5>
+          <a href="#servicios">Transporte empresarial</a>
+          <a href="#servicios">Gestión corporativa</a>
+          <a href="#servicios">Gestión ganadera</a>
+        </div>
+        <div class="footer-col">
+          <h5>Compañía</h5>
+          <a href="#nosotros">Quiénes somos</a>
+          <a href="#experiencia">Experiencia</a>
+          <a href="#sectores">Sectores</a>
+        </div>
+        <div class="footer-col">
+          <h5>Contacto</h5>
+          <a href={WHATSAPP} target="_blank" rel="noopener">WhatsApp</a>
+          <a href="#contacto">{PHONE_DISPLAY}</a>
+          <a href="#contacto">Bogotá · Caribe</a>
+        </div>
       </div>
       <div class="footer-bottom">
         <span>© {new Date().getFullYear()} Neerta. Todos los derechos reservados.</span>
@@ -307,4 +329,9 @@ const PHONE_DISPLAY = '+57 317 6477122';
       </div>
     </div>
   </footer>
+
+  <!-- ============ WhatsApp flotante ============ -->
+  <a href={WHATSAPP} class="wa-fab" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.3c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.4 15 4 13.5 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8.3-8 8.3zm4.5-6c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.5-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.1-.6-1.5-.8-2-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.8.9-.8 2.1s.9 2.5 1 2.7c.1.2 1.9 2.9 4.6 4.1.6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.5-.3z"/></svg>
+  </a>
 </Layout>
